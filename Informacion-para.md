@@ -11,3 +11,7 @@ Todos los codigos para configuracion de las teclas.
 
 [https://github.com/qmk/qmk_toolbox/releases](https://github.com/qmk/qmk_toolbox/releases)
 
+video
+
+[https://www.youtube.com/watch?v=gGcfSjZFHV8](https://www.youtube.com/watch?v=gGcfSjZFHV8)
+
